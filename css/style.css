@@ -1193,6 +1193,21 @@ strong {
   }
 }
 
+/* texto do sobre c/ a bandeira do lado */
+.sobre-grade {
+  display: grid;
+  gap: var(--espaco-lg);
+  align-items: start;
+}
+
+.bandeira { max-width: 22rem; }
+
+.bandeira img {
+  width: 100%;
+  height: auto;
+  border: var(--borda-fina) solid var(--cor-borda);
+}
+
 /* duas colunas e mapa pequeno */
 .duas-colunas {
   display: grid;
@@ -3341,6 +3356,11 @@ tbody tr:last-child td {
   .duas-colunas {
     grid-template-columns: 1fr 1fr;
     gap: var(--espaco-xl);
+  }
+
+  .sobre-grade {
+    grid-template-columns: minmax(0, var(--largura-texto)) 20rem;
+    justify-content: space-between;
   }
 
   .comparativo {
