@@ -5932,5 +5932,160 @@
    }
   ],
   "escolhida": 0
+ },
+ {
+  "seed": "bio-densa",
+  "pagina": "turismo.html",
+  "destino": "assets/natureza/floresta-densa.jpg",
+  "largura": 640,
+  "altura": 480,
+  "alt": "Morros cobertos de mata fechada e muito verde na Serra do Mar, em Jaraguá do Sul.",
+  "busca": [
+   "Mata Atlântica Serra do Mar Santa Catarina"
+  ],
+  "incerta": false,
+  "versao": 2,
+  "candidatas": [
+   {
+    "titulo": "File:CIMA wikipedia.jpg",
+    "arquivo": "CIMA wikipedia.jpg",
+    "largura": 1200,
+    "altura": 900,
+    "bytes": 397399,
+    "pagina": "https://commons.wikimedia.org/wiki/File:CIMA_wikipedia.jpg",
+    "autor": "Gwoehl",
+    "licenca": "Public domain",
+    "licenca_id": "pd",
+    "termos": "Public domain",
+    "descricao": "Mata Atlântica, Serra do Mar — Jaraguá do Sul, Santa Catarina (SC), Brasil. Futuro Centro Interpretativo da Mata Atlântica, Parque Natural de Jaraguá do Sul.",
+    "atribuicao_exigida": false
+   }
+  ],
+  "escolhida": 0,
+  "exige_sc": true
+ },
+ {
+  "seed": "bio-mista",
+  "pagina": "turismo.html",
+  "destino": "assets/natureza/floresta-mista.jpg",
+  "largura": 640,
+  "altura": 480,
+  "alt": "Rio de águas claras entre pedras, com mata nativa e araucárias nas margens, em Painel.",
+  "busca": [
+   "Floresta Ombrófila Mista Santa Catarina"
+  ],
+  "incerta": false,
+  "versao": 2,
+  "candidatas": [
+   {
+    "titulo": "File:Planalto serrano.JPG",
+    "arquivo": "Planalto serrano.JPG",
+    "largura": 2048,
+    "altura": 1536,
+    "bytes": 2049413,
+    "pagina": "https://commons.wikimedia.org/wiki/File:Planalto_serrano.JPG",
+    "autor": "Sortica at Portuguese Wikipedia",
+    "licenca": "Public domain",
+    "licenca_id": "pd",
+    "termos": "Public domain",
+    "descricao": "Fotografia tirada no Rio das Pedras no município de Painel SC, com paisagem típico do planalto serrano, mata nativa e araucárias.",
+    "atribuicao_exigida": false
+   }
+  ],
+  "escolhida": 0,
+  "exige_sc": true
+ },
+ {
+  "seed": "bio-decidual",
+  "pagina": "turismo.html",
+  "destino": "assets/natureza/floresta-decidual.jpg",
+  "largura": 640,
+  "altura": 480,
+  "alt": "Morro coberto de mata às margens do rio Uruguai, com uma ponte ao fundo, no Goio-En, em Chapecó.",
+  "busca": [
+   "Goio-En Chapecó"
+  ],
+  "incerta": false,
+  "versao": 2,
+  "candidatas": [
+   {
+    "titulo": "File:Goio en - 1.jpg",
+    "arquivo": "Goio en - 1.jpg",
+    "largura": 3264,
+    "altura": 1836,
+    "bytes": 2642507,
+    "pagina": "https://commons.wikimedia.org/wiki/File:Goio_en_-_1.jpg",
+    "autor": "Misael Betlinski",
+    "licenca": "CC BY-SA 4.0",
+    "licenca_id": "cc-by-sa-4.0",
+    "termos": "Creative Commons Attribution-Share Alike 4.0",
+    "descricao": "",
+    "atribuicao_exigida": true
+   }
+  ],
+  "escolhida": 0,
+  "exige_sc": true
+ },
+ {
+  "seed": "bio-campos",
+  "pagina": "turismo.html",
+  "destino": "assets/natureza/campos-altitude.jpg",
+  "largura": 640,
+  "altura": 480,
+  "alt": "Campo aberto de capim dourado com uma linha de araucárias ao fundo, em Urupema.",
+  "busca": [
+   "campos de altitude Santa Catarina"
+  ],
+  "incerta": false,
+  "versao": 2,
+  "candidatas": [
+   {
+    "titulo": "File:Reserva Particular do Patrimônio Natural Papagaio-de-Altitude - Liu Idárraga Orozco (26).jpg",
+    "arquivo": "Reserva Particular do Patrimônio Natural Papagaio-de-Altitude - Liu Idárraga Orozco (26).jpg",
+    "largura": 5807,
+    "altura": 3266,
+    "bytes": 5144975,
+    "pagina": "https://commons.wikimedia.org/wiki/File:Reserva_Particular_do_Patrim%C3%B4nio_Natural_Papagaio-de-Altitude_-_Liu_Id%C3%A1rraga_Orozco_(26).jpg",
+    "autor": "Liu Idárraga Orozco",
+    "licenca": "CC BY-SA 4.0",
+    "licenca_id": "cc-by-sa-4.0",
+    "termos": "Creative Commons Attribution-Share Alike 4.0",
+    "descricao": "Reserva Particular do Patrimônio Natural Papagaio-de-Altitude de nível Federal, localizada em Urupema (Santa Catarina – Brasil)",
+    "atribuicao_exigida": true
+   }
+  ],
+  "escolhida": 0,
+  "exige_sc": true
+ },
+ {
+  "seed": "bio-koppen",
+  "pagina": "turismo.html",
+  "destino": "assets/natureza/clima-koppen.png",
+  "largura": 960,
+  "altura": 856,
+  "alt": "Mapa de Santa Catarina com os tipos de clima: Cfa no litoral, nos vales e no extremo oeste e Cfb no planalto e na serra.",
+  "busca": [
+   "Köppen Santa Catarina"
+  ],
+  "incerta": false,
+  "versao": 2,
+  "candidatas": [
+   {
+    "titulo": "File:Clima de Santa Catarina (Köppen).svg",
+    "arquivo": "Clima de Santa Catarina (Köppen).svg",
+    "largura": 512,
+    "altura": 456,
+    "bytes": 1825354,
+    "pagina": "https://commons.wikimedia.org/wiki/File:Clima_de_Santa_Catarina_(K%C3%B6ppen).svg",
+    "autor": "Allice Hunter",
+    "licenca": "CC BY-SA 4.0",
+    "licenca_id": "cc-by-sa-4.0",
+    "termos": "Creative Commons Attribution-Share Alike 4.0",
+    "descricao": "Tipos climáticos de Santa Catarina",
+    "atribuicao_exigida": true
+   }
+  ],
+  "escolhida": 0,
+  "exige_sc": true
  }
 ]

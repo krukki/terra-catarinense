@@ -967,5 +967,65 @@
    "parque tecnológico Florianópolis"
   ],
   "incerta": false
+ },
+ {
+  "seed": "bio-densa",
+  "pagina": "turismo.html",
+  "destino": "assets/natureza/floresta-densa.jpg",
+  "largura": 640,
+  "altura": 480,
+  "alt": "Morros cobertos de mata fechada e muito verde na Serra do Mar, em Jaraguá do Sul.",
+  "busca": [
+   "Mata Atlântica Serra do Mar Santa Catarina"
+  ],
+  "incerta": false
+ },
+ {
+  "seed": "bio-mista",
+  "pagina": "turismo.html",
+  "destino": "assets/natureza/floresta-mista.jpg",
+  "largura": 640,
+  "altura": 480,
+  "alt": "Rio de águas claras entre pedras, com mata nativa e araucárias nas margens, em Painel.",
+  "busca": [
+   "Floresta Ombrófila Mista Santa Catarina"
+  ],
+  "incerta": false
+ },
+ {
+  "seed": "bio-decidual",
+  "pagina": "turismo.html",
+  "destino": "assets/natureza/floresta-decidual.jpg",
+  "largura": 640,
+  "altura": 480,
+  "alt": "Morro coberto de mata às margens do rio Uruguai, com uma ponte ao fundo, no Goio-En, em Chapecó.",
+  "busca": [
+   "Goio-En Chapecó"
+  ],
+  "incerta": false
+ },
+ {
+  "seed": "bio-campos",
+  "pagina": "turismo.html",
+  "destino": "assets/natureza/campos-altitude.jpg",
+  "largura": 640,
+  "altura": 480,
+  "alt": "Campo aberto de capim dourado com uma linha de araucárias ao fundo, em Urupema.",
+  "busca": [
+   "campos de altitude Santa Catarina"
+  ],
+  "incerta": false
+ },
+ {
+  "seed": "bio-koppen",
+  "pagina": "turismo.html",
+  "destino": "assets/natureza/clima-koppen.png",
+  "largura": 960,
+  "altura": 856,
+  "alt": "Mapa de Santa Catarina com os tipos de clima: Cfa no litoral, nos vales e no extremo oeste e Cfb no planalto e na serra.",
+  "busca": [
+   "Köppen Santa Catarina"
+  ],
+  "incerta": false
  }
 ]

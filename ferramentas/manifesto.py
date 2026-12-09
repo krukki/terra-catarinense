@@ -157,6 +157,16 @@ VAGAS = {
         ["Epagri Ciram agrometeorologia"]),
     "edu-tecnologia": ("educacao", "polo-tecnologia",
         ["parque tecnológico Florianópolis"]),
+    "bio-densa": ("natureza", "floresta-densa",
+        ["Mata Atlântica Serra do Mar Santa Catarina"]),
+    "bio-mista": ("natureza", "floresta-mista",
+        ["Floresta Ombrófila Mista Santa Catarina"]),
+    "bio-decidual": ("natureza", "floresta-decidual",
+        ["Goio-En Chapecó"]),
+    "bio-campos": ("natureza", "campos-altitude",
+        ["campos de altitude Santa Catarina"]),
+    "bio-koppen": ("natureza", "clima-koppen",
+        ["Köppen Santa Catarina"]),
 }
 
 INCERTAS = {
