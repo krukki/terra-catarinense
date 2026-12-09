@@ -141,6 +141,20 @@ VAGAS = {
         ["Eubalaena australis Santa Catarina", "Eubalaena australis"]),
     "nat-lontra": ("natureza", "lontra",
         ["Lontra longicaudis", "lontra neotropical"]),
+    "des-enchente": ("desastres", "enchente-vale",
+        ["enchente Santa Catarina"]),
+    "des-2008": ("desastres", "deslizamento-2008",
+        ["deslizamento Blumenau 2008"]),
+    "des-catarina": ("desastres", "furacao-catarina",
+        ["Hurricane Catarina ISS"]),
+    "des-tornado": ("desastres", "tornado-xanxere",
+        ["tornado Xanxerê"]),
+    "edu-ufsc": ("educacao", "ufsc-reitoria",
+        ["UFSC Reitoria"]),
+    "edu-ensino": ("educacao", "ifsc-laboratorio",
+        ["IFSC laboratório"]),
+    "edu-campo": ("educacao", "epagri-estacao",
+        ["Epagri Ciram agrometeorologia"]),
 }
 
 INCERTAS = {

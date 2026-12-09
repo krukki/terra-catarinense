@@ -5722,5 +5722,215 @@
   ],
   "escolhida": 0,
   "exige_sc": true
+ },
+ {
+  "seed": "des-enchente",
+  "pagina": "turismo.html",
+  "destino": "assets/desastres/enchente-vale.jpg",
+  "largura": 640,
+  "altura": 480,
+  "alt": "Rua de bairro residencial tomada pela água barrenta de uma enchente, vista do alto.",
+  "busca": [
+   "enchente Santa Catarina"
+  ],
+  "incerta": false,
+  "versao": 2,
+  "candidatas": [
+   {
+    "titulo": "File:Chuva Santa Catarina2.jpg",
+    "arquivo": "Chuva Santa Catarina2.jpg",
+    "largura": 2648,
+    "altura": 1772,
+    "bytes": 335902,
+    "pagina": "https://commons.wikimedia.org/wiki/File:Chuva_Santa_Catarina2.jpg",
+    "autor": "enviada por moradores à página da Agência Brasil",
+    "licenca": "CC BY 3.0 br",
+    "licenca_id": "cc-by-3.0-br",
+    "termos": "Creative Commons Attribution 3.0 br",
+    "descricao": "Uma região do estado de Santa Catarina afetada pelas chuvas de 2008",
+    "atribuicao_exigida": true
+   }
+  ],
+  "escolhida": 0
+ },
+ {
+  "seed": "des-2008",
+  "pagina": "turismo.html",
+  "destino": "assets/desastres/deslizamento-2008.jpg",
+  "largura": 640,
+  "altura": 480,
+  "alt": "Encosta de morro com a terra exposta por um deslizamento, cercada de mata.",
+  "busca": [
+   "deslizamento Blumenau 2008"
+  ],
+  "incerta": false,
+  "versao": 2,
+  "candidatas": [
+   {
+    "titulo": "File:Enchente Blumenau Morro do Centénario.jpg",
+    "arquivo": "Enchente Blumenau Morro do Centénario.jpg",
+    "largura": 1944,
+    "altura": 2896,
+    "bytes": 1373916,
+    "pagina": "https://commons.wikimedia.org/wiki/File:Enchente_Blumenau_Morro_do_Cent%C3%A9nario.jpg",
+    "autor": "Cristian Janke",
+    "licenca": "CC BY-SA 2.0",
+    "licenca_id": "cc-by-sa-2.0",
+    "termos": "Creative Commons Attribution-Share Alike 2.0",
+    "descricao": "Casa e antena em área de risco no Morro do Centénario, durante a enchente em Blumenau em 2008.",
+    "atribuicao_exigida": true
+   }
+  ],
+  "escolhida": 0
+ },
+ {
+  "seed": "des-catarina",
+  "pagina": "turismo.html",
+  "destino": "assets/desastres/furacao-catarina.jpg",
+  "largura": 640,
+  "altura": 480,
+  "alt": "O Furacão Catarina visto do espaço, com o olho no centro e as nuvens girando em espiral sobre o oceano.",
+  "busca": [
+   "Hurricane Catarina ISS"
+  ],
+  "incerta": false,
+  "versao": 2,
+  "candidatas": [
+   {
+    "titulo": "File:Hurricane Catarina from the ISS on March 26 2004.jpg",
+    "arquivo": "Hurricane Catarina from the ISS on March 26 2004.jpg",
+    "largura": 3032,
+    "altura": 2008,
+    "bytes": 2379527,
+    "pagina": "https://commons.wikimedia.org/wiki/File:Hurricane_Catarina_from_the_ISS_on_March_26_2004.jpg",
+    "autor": "Astronaut photograph ISS008-E-19646 was taken March 7, 2004, with a Kodak DCS760 digital camera equipped with an 50-mm lens, and is provided by the Earth Observations Laboratory, Johnson Space Center.",
+    "licenca": "Public domain",
+    "licenca_id": "pd",
+    "termos": "Public domain",
+    "descricao": "Before the year 2004, only two tropical cyclones had ever been noted in the South Atlantic Basin, and no hurricane. However, a circulation center well off the coast of southern Brazil developed tropical cyclone characteristics and continued to intensify as it moved westward. The system developed an ",
+    "atribuicao_exigida": false
+   }
+  ],
+  "escolhida": 0
+ },
+ {
+  "seed": "des-tornado",
+  "pagina": "turismo.html",
+  "destino": "assets/desastres/tornado-xanxere.jpg",
+  "largura": 640,
+  "altura": 480,
+  "alt": "Nuvem escura de tempestade chegando sobre os prédios de Xanxerê em 2015.",
+  "busca": [
+   "tornado Xanxerê"
+  ],
+  "incerta": false,
+  "versao": 2,
+  "candidatas": [
+   {
+    "titulo": "File:2015-Xanxere-tornado.jpg",
+    "arquivo": "2015-Xanxere-tornado.jpg",
+    "largura": 1366,
+    "altura": 768,
+    "bytes": 264362,
+    "pagina": "https://commons.wikimedia.org/wiki/File:2015-Xanxere-tornado.jpg",
+    "autor": "Reproduction/RBS TV",
+    "licenca": "CC BY 4.0",
+    "licenca_id": "cc-by-4.0",
+    "termos": "Creative Commons Attribution 4.0",
+    "descricao": "A view of the tornado as it passes through Xanxerê",
+    "atribuicao_exigida": true
+   }
+  ],
+  "escolhida": 0
+ },
+ {
+  "seed": "edu-ufsc",
+  "pagina": "panorama.html",
+  "destino": "assets/educacao/ufsc-reitoria.jpg",
+  "largura": 640,
+  "altura": 480,
+  "alt": "Prédio da Reitoria da UFSC, com bandeiras hasteadas na frente, sob céu azul.",
+  "busca": [
+   "UFSC Reitoria"
+  ],
+  "incerta": false,
+  "versao": 2,
+  "candidatas": [
+   {
+    "titulo": "File:Prédio da Reitoria - Universidade Federal de Santa Catarina (UFSC).JPG",
+    "arquivo": "Prédio da Reitoria - Universidade Federal de Santa Catarina (UFSC).JPG",
+    "largura": 2352,
+    "altura": 1568,
+    "bytes": 2046376,
+    "pagina": "https://commons.wikimedia.org/wiki/File:Pr%C3%A9dio_da_Reitoria_-_Universidade_Federal_de_Santa_Catarina_(UFSC).JPG",
+    "autor": "Airtonjordani",
+    "licenca": "CC BY-SA 4.0",
+    "licenca_id": "cc-by-sa-4.0",
+    "termos": "Creative Commons Attribution-Share Alike 4.0",
+    "descricao": "Vista do prédio da Reitoria da UFSC, Praça da Cidadania, Campus Reitor João David Ferreira Lima - Florianópolis/SC",
+    "atribuicao_exigida": true
+   }
+  ],
+  "escolhida": 0
+ },
+ {
+  "seed": "edu-ensino",
+  "pagina": "panorama.html",
+  "destino": "assets/educacao/ifsc-laboratorio.jpg",
+  "largura": 640,
+  "altura": 480,
+  "alt": "Estudante de engenharia do IFSC ajustando um osciloscópio no laboratório.",
+  "busca": [
+   "IFSC laboratório"
+  ],
+  "incerta": false,
+  "versao": 2,
+  "candidatas": [
+   {
+    "titulo": "File:Aluno do curso superior de Engenharia de Controle e Automação do Instituto Federal de Santa Catarina, Campus Chapecó..JPEG",
+    "arquivo": "Aluno do curso superior de Engenharia de Controle e Automação do Instituto Federal de Santa Catarina, Campus Chapecó..JPEG",
+    "largura": 3476,
+    "altura": 2360,
+    "bytes": 763586,
+    "pagina": "https://commons.wikimedia.org/wiki/File:Aluno_do_curso_superior_de_Engenharia_de_Controle_e_Automa%C3%A7%C3%A3o_do_Instituto_Federal_de_Santa_Catarina,_Campus_Chapec%C3%B3..JPEG",
+    "autor": "SicTheBoss",
+    "licenca": "CC BY-SA 3.0",
+    "licenca_id": "cc-by-sa-3.0",
+    "termos": "Creative Commons Attribution-Share Alike 3.0",
+    "descricao": "Aluno da Engenharia de Controle e Automação do Instituto Federal de Santa Catarina Campus Chapecó",
+    "atribuicao_exigida": true
+   }
+  ],
+  "escolhida": 0
+ },
+ {
+  "seed": "edu-campo",
+  "pagina": "panorama.html",
+  "destino": "assets/educacao/epagri-estacao.jpg",
+  "largura": 640,
+  "altura": 480,
+  "alt": "Estação meteorológica automática da Epagri num campo aberto, com uma torre alta e cercado de madeira.",
+  "busca": [
+   "Epagri Ciram agrometeorologia"
+  ],
+  "incerta": false,
+  "versao": 2,
+  "candidatas": [
+   {
+    "titulo": "File:Agrometeorologia Epagri Ciram.jpg",
+    "arquivo": "Agrometeorologia Epagri Ciram.jpg",
+    "largura": 2592,
+    "altura": 1944,
+    "bytes": 1091871,
+    "pagina": "https://commons.wikimedia.org/wiki/File:Agrometeorologia_Epagri_Ciram.jpg",
+    "autor": "Edsonsilva2005",
+    "licenca": "CC BY-SA 3.0",
+    "licenca_id": "cc-by-sa-3.0",
+    "termos": "Creative Commons Attribution-Share Alike 3.0",
+    "descricao": "Estações meteorológicas automáticas compõem a Rede de Monitoramento Ambiental de SC, cuja ampliação e manutenção é função do setor de agrometeorologia",
+    "atribuicao_exigida": true
+   }
+  ],
+  "escolhida": 0
  }
 ]

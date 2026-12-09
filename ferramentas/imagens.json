@@ -871,5 +871,89 @@
    "lontra neotropical"
   ],
   "incerta": false
+ },
+ {
+  "seed": "des-enchente",
+  "pagina": "turismo.html",
+  "destino": "assets/desastres/enchente-vale.jpg",
+  "largura": 640,
+  "altura": 480,
+  "alt": "Rua de bairro residencial tomada pela água barrenta de uma enchente, vista do alto.",
+  "busca": [
+   "enchente Santa Catarina"
+  ],
+  "incerta": false
+ },
+ {
+  "seed": "des-2008",
+  "pagina": "turismo.html",
+  "destino": "assets/desastres/deslizamento-2008.jpg",
+  "largura": 640,
+  "altura": 480,
+  "alt": "Encosta de morro com a terra exposta por um deslizamento, cercada de mata.",
+  "busca": [
+   "deslizamento Blumenau 2008"
+  ],
+  "incerta": false
+ },
+ {
+  "seed": "des-catarina",
+  "pagina": "turismo.html",
+  "destino": "assets/desastres/furacao-catarina.jpg",
+  "largura": 640,
+  "altura": 480,
+  "alt": "O Furacão Catarina visto do espaço, com o olho no centro e as nuvens girando em espiral sobre o oceano.",
+  "busca": [
+   "Hurricane Catarina ISS"
+  ],
+  "incerta": false
+ },
+ {
+  "seed": "des-tornado",
+  "pagina": "turismo.html",
+  "destino": "assets/desastres/tornado-xanxere.jpg",
+  "largura": 640,
+  "altura": 480,
+  "alt": "Nuvem escura de tempestade chegando sobre os prédios de Xanxerê em 2015.",
+  "busca": [
+   "tornado Xanxerê"
+  ],
+  "incerta": false
+ },
+ {
+  "seed": "edu-ufsc",
+  "pagina": "panorama.html",
+  "destino": "assets/educacao/ufsc-reitoria.jpg",
+  "largura": 640,
+  "altura": 480,
+  "alt": "Prédio da Reitoria da UFSC, com bandeiras hasteadas na frente, sob céu azul.",
+  "busca": [
+   "UFSC Reitoria"
+  ],
+  "incerta": false
+ },
+ {
+  "seed": "edu-ensino",
+  "pagina": "panorama.html",
+  "destino": "assets/educacao/ifsc-laboratorio.jpg",
+  "largura": 640,
+  "altura": 480,
+  "alt": "Estudante de engenharia do IFSC ajustando um osciloscópio no laboratório.",
+  "busca": [
+   "IFSC laboratório"
+  ],
+  "incerta": false
+ },
+ {
+  "seed": "edu-campo",
+  "pagina": "panorama.html",
+  "destino": "assets/educacao/epagri-estacao.jpg",
+  "largura": 640,
+  "altura": 480,
+  "alt": "Estação meteorológica automática da Epagri num campo aberto, com uma torre alta e cercado de madeira.",
+  "busca": [
+   "Epagri Ciram agrometeorologia"
+  ],
+  "incerta": false
  }
 ]
