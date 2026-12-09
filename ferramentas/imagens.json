@@ -955,5 +955,17 @@
    "Epagri Ciram agrometeorologia"
   ],
   "incerta": false
+ },
+ {
+  "seed": "edu-tecnologia",
+  "pagina": "panorama.html",
+  "destino": "assets/educacao/polo-tecnologia.jpg",
+  "largura": 640,
+  "altura": 480,
+  "alt": "Ilustração de um prédio de escritórios todo envidraçado à beira d’água, com as luzes acesas ao entardecer.",
+  "busca": [
+   "parque tecnológico Florianópolis"
+  ],
+  "incerta": false
  }
 ]

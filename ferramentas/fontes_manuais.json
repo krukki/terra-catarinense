@@ -206,5 +206,14 @@
   "fonte": "",
   "licenca": "",
   "print": ""
+ },
+
+ "edu-tecnologia": {
+  "arquivo": "assets/educacao/polo-tecnologia.jpg",
+  "titulo": "Prédio de tecnologia (ilustração de projeto)",
+  "credito": "Imagem escolhida pelo autor do site, origem a confirmar",
+  "fonte": "",
+  "licenca": "",
+  "print": ""
  }
 }

@@ -155,6 +155,8 @@ VAGAS = {
         ["IFSC laboratório"]),
     "edu-campo": ("educacao", "epagri-estacao",
         ["Epagri Ciram agrometeorologia"]),
+    "edu-tecnologia": ("educacao", "polo-tecnologia",
+        ["parque tecnológico Florianópolis"]),
 }
 
 INCERTAS = {
