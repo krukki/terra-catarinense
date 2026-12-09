@@ -1280,6 +1280,18 @@ strong {
   color: var(--cor-texto-suave);
 }
 
+/* cartoes c/ texto corrido em vez de nums como no significado da bandeira */
+.cards-dados--texto { grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); }
+
+.cards-dados--texto dd {
+  font-family: var(--fonte-texto);
+  font-size: 0.95rem;
+  font-weight: 400;
+  line-height: 1.55;
+  letter-spacing: 0;
+  hyphens: manual;
+}
+
 /* caixinha de vc sabia */
 .voce-sabia {
   margin-top: 2rem;
