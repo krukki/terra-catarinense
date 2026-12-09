@@ -2586,6 +2586,10 @@ th, td {
 
 td { font-variant-numeric: tabular-nums; }
 
+/* tabela larga rola p/ o lado no celular em vez de espremer */
+.tabela--larga td { white-space: nowrap; }
+.tabela--larga td:last-child { min-width: 18rem; white-space: normal; }
+
 thead th {
   font-family: var(--fonte-mono);
   font-size: 0.68rem;
