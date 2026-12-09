@@ -125,6 +125,22 @@ VAGAS = {
         ["Oktoberfest Blumenau trajes", "dança folclórica alemã Brasil"]),
     "cur-bolshoi": ("cultura", "bolshoi",
         ["Escola Bolshoi Joinville", "bailarinos ensaio Joinville"]),
+    "nat-araucaria": ("natureza", "araucaria",
+        ["Araucaria angustifolia Santa Catarina", "Araucaria angustifolia pinheiro-do-paraná"]),
+    "nat-imbuia": ("natureza", "imbuia",
+        ["Ocotea porosa", "imbuia árvore"]),
+    "nat-restinga": ("natureza", "restinga",
+        ["restinga Santa Catarina dunas vegetação", "restinga Florianópolis"]),
+    "nat-mangue": ("natureza", "mangue",
+        ["manguezal Florianópolis", "Manguezal do Itacorubi"]),
+    "nat-boto-cinza": ("natureza", "boto-cinza",
+        ["Sotalia guianensis", "boto-cinza"]),
+    "nat-charao": ("natureza", "papagaio-charao",
+        ["Amazona pretrei", "papagaio-charão"]),
+    "nat-baleia-franca": ("natureza", "baleia-franca",
+        ["Eubalaena australis Santa Catarina", "Eubalaena australis"]),
+    "nat-lontra": ("natureza", "lontra",
+        ["Lontra longicaudis", "lontra neotropical"]),
 }
 
 INCERTAS = {

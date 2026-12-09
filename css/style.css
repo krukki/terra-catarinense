@@ -2526,6 +2526,17 @@ strong {
   border-top: 0.125rem solid var(--cor-texto);
 }
 
+/* foto no topo do bloco encostada nas bordas */
+.bloco__foto {
+  display: block;
+  width: calc(100% + 2.8rem);
+  max-width: none;
+  height: auto;
+  margin: -1.4rem -1.4rem 1.2rem;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
 .bloco__icone {
   display: grid;
   place-items: center;

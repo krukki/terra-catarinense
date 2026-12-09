@@ -767,5 +767,109 @@
    "Timbó Santa Catarina centro"
   ],
   "incerta": false
+ },
+ {
+  "seed": "nat-araucaria",
+  "pagina": "turismo.html",
+  "destino": "assets/natureza/araucaria.jpg",
+  "largura": 800,
+  "altura": 500,
+  "alt": "Araucária adulta com a copa em forma de taça, no planalto catarinense.",
+  "busca": [
+   "Araucaria angustifolia Santa Catarina",
+   "Araucaria angustifolia pinheiro-do-paraná"
+  ],
+  "incerta": false
+ },
+ {
+  "seed": "nat-imbuia",
+  "pagina": "turismo.html",
+  "destino": "assets/natureza/imbuia.jpg",
+  "largura": 800,
+  "altura": 500,
+  "alt": "Imbuia, árvore de tronco grosso e madeira escura da mata de araucárias.",
+  "busca": [
+   "Ocotea porosa",
+   "imbuia árvore"
+  ],
+  "incerta": false
+ },
+ {
+  "seed": "nat-restinga",
+  "pagina": "turismo.html",
+  "destino": "assets/natureza/restinga.jpg",
+  "largura": 800,
+  "altura": 500,
+  "alt": "Vegetação baixa de restinga cobrindo as dunas, com o mar ao fundo.",
+  "busca": [
+   "restinga Santa Catarina dunas vegetação",
+   "restinga Florianópolis"
+  ],
+  "incerta": false
+ },
+ {
+  "seed": "nat-mangue",
+  "pagina": "turismo.html",
+  "destino": "assets/natureza/mangue.jpg",
+  "largura": 800,
+  "altura": 500,
+  "alt": "Manguezal com raízes aéreas sobre a água rasa da baía.",
+  "busca": [
+   "manguezal Florianópolis",
+   "Manguezal do Itacorubi"
+  ],
+  "incerta": false
+ },
+ {
+  "seed": "nat-boto-cinza",
+  "pagina": "turismo.html",
+  "destino": "assets/natureza/boto-cinza.jpg",
+  "largura": 800,
+  "altura": 500,
+  "alt": "Boto-cinza nadando com o dorso e a nadadeira fora da água.",
+  "busca": [
+   "Sotalia guianensis",
+   "boto-cinza"
+  ],
+  "incerta": false
+ },
+ {
+  "seed": "nat-charao",
+  "pagina": "turismo.html",
+  "destino": "assets/natureza/papagaio-charao.jpg",
+  "largura": 800,
+  "altura": 500,
+  "alt": "Papagaio-charão, de penas verdes e manchas vermelhas na cabeça e nas asas.",
+  "busca": [
+   "Amazona pretrei",
+   "papagaio-charão"
+  ],
+  "incerta": false
+ },
+ {
+  "seed": "nat-baleia-franca",
+  "pagina": "turismo.html",
+  "destino": "assets/natureza/baleia-franca.jpg",
+  "largura": 800,
+  "altura": 500,
+  "alt": "Baleia-franca-austral com a cabeça e as calosidades fora da água.",
+  "busca": [
+   "Eubalaena australis Santa Catarina",
+   "Eubalaena australis"
+  ],
+  "incerta": false
+ },
+ {
+  "seed": "nat-lontra",
+  "pagina": "turismo.html",
+  "destino": "assets/natureza/lontra.jpg",
+  "largura": 800,
+  "altura": 500,
+  "alt": "Lontra-neotropical na beira de um rio, com o corpo molhado.",
+  "busca": [
+   "Lontra longicaudis",
+   "lontra neotropical"
+  ],
+  "incerta": false
  }
 ]

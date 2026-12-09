@@ -134,5 +134,77 @@
   "fonte": "https://commons.wikimedia.org/wiki/File:RenatoSoares_Cuca_Pomerode_SC_(26016919937).jpg",
   "licenca": "domínio público",
   "print": ""
+ },
+
+ "nat-araucaria": {
+  "arquivo": "assets/natureza/araucaria.jpg",
+  "titulo": "Araucárias",
+  "credito": "Foto escolhida pelo autor do site, origem a confirmar",
+  "fonte": "",
+  "licenca": "",
+  "print": ""
+ },
+
+ "nat-imbuia": {
+  "arquivo": "assets/natureza/imbuia.jpg",
+  "titulo": "Imbuia",
+  "credito": "Foto escolhida pelo autor do site, origem a confirmar",
+  "fonte": "",
+  "licenca": "",
+  "print": ""
+ },
+
+ "nat-restinga": {
+  "arquivo": "assets/natureza/restinga.jpg",
+  "titulo": "Restinga no litoral",
+  "credito": "Foto escolhida pelo autor do site, origem a confirmar",
+  "fonte": "",
+  "licenca": "",
+  "print": ""
+ },
+
+ "nat-mangue": {
+  "arquivo": "assets/natureza/mangue.jpg",
+  "titulo": "Manguezal",
+  "credito": "Foto escolhida pelo autor do site, origem a confirmar",
+  "fonte": "",
+  "licenca": "",
+  "print": ""
+ },
+
+ "nat-boto-cinza": {
+  "arquivo": "assets/natureza/boto-cinza.jpg",
+  "titulo": "Boto-cinza saltando",
+  "credito": "Foto escolhida pelo autor do site, origem a confirmar",
+  "fonte": "",
+  "licenca": "",
+  "print": ""
+ },
+
+ "nat-charao": {
+  "arquivo": "assets/natureza/papagaio-charao.jpg",
+  "titulo": "Papagaio-charão",
+  "credito": "Foto escolhida pelo autor do site, origem a confirmar",
+  "fonte": "",
+  "licenca": "",
+  "print": ""
+ },
+
+ "nat-baleia-franca": {
+  "arquivo": "assets/natureza/baleia-franca.jpg",
+  "titulo": "Baleia-franca saltando",
+  "credito": "Foto escolhida pelo autor do site, origem a confirmar",
+  "fonte": "",
+  "licenca": "",
+  "print": ""
+ },
+
+ "nat-lontra": {
+  "arquivo": "assets/natureza/lontra.jpg",
+  "titulo": "Lontra-neotropical",
+  "credito": "Foto escolhida pelo autor do site, origem a confirmar",
+  "fonte": "",
+  "licenca": "",
+  "print": ""
  }
 }
