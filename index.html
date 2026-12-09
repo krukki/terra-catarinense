@@ -29,8 +29,8 @@
 
   <!-- o ?v= obriga o navegador a baixar o css novo qdo ele muda
        entao aumente o num sempre q mexer no css -->
-  <link rel="stylesheet" href="css/style.css?v=5">
-  <link rel="stylesheet" href="css/estados.css?v=5">
+  <link rel="stylesheet" href="css/style.css?v=6">
+  <link rel="stylesheet" href="css/estados.css?v=6">
 
 </head>
 <body id="topo">
@@ -225,11 +225,25 @@
 
           <!-- bandeira oficial do estado em svg baixada do wikimedia commons -->
           <figure class="mapa-quadro bandeira revelar">
-            <img src="assets/bandeira-sc.svg"
-                 alt="Bandeira de Santa Catarina: três faixas horizontais, vermelha, branca e vermelha, com um losango verde no centro e o brasão do estado."
-                 width="836" height="608" loading="lazy" decoding="async">
-            <figcaption>Bandeira de Santa Catarina: faixas vermelha e branca, losango verde e o brasão do estado ao centro.</figcaption>
+            <!-- clicar na bandeira abre ela em tela cheia pelo popover s/ js -->
+            <button class="bandeira__abrir" type="button" popovertarget="bandeira-tela"
+                    aria-label="Ver a bandeira de Santa Catarina em tela cheia">
+              <img src="assets/bandeira-sc.svg"
+                   alt="Bandeira de Santa Catarina: três faixas horizontais, vermelha, branca e vermelha, com um losango verde no centro e o brasão do estado."
+                   width="836" height="608" loading="lazy" decoding="async">
+            </button>
+            <figcaption>Bandeira de Santa Catarina: faixas vermelha e branca, losango verde e o brasão do estado ao centro. Clique para ver em tela cheia.</figcaption>
           </figure>
+
+          <!-- a tela toda e um btn entao qualquer clique fecha e o esc tb -->
+          <div class="bandeira-tela" id="bandeira-tela" popover>
+            <button class="bandeira-tela__fechar" type="button"
+                    popovertarget="bandeira-tela" popovertargetaction="hide"
+                    aria-label="Fechar a bandeira em tela cheia">
+              <img src="assets/bandeira-sc.svg" alt="" width="836" height="608" loading="lazy" decoding="async">
+              <span class="bandeira-tela__aviso" aria-hidden="true">Fechar ✕</span>
+            </button>
+          </div>
         </div>
 
         <!-- cada parte da bandeira e do brasao c/ o q ela representa -->

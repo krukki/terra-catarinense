@@ -1208,6 +1208,58 @@ strong {
   border: var(--borda-fina) solid var(--cor-borda);
 }
 
+/* bandeira em tela cheia ao clicar */
+.bandeira__abrir {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: zoom-in;
+}
+
+.bandeira-tela {
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background-color: #0a0c0b;
+}
+
+.bandeira-tela__fechar {
+  position: relative;
+  display: grid;
+  grid-template: minmax(0, 1fr) / minmax(0, 1fr);
+  width: 100%;
+  height: 100%;
+  padding: clamp(1rem, 4vw, 3rem);
+  border: 0;
+  background: none;
+  cursor: zoom-out;
+}
+
+.bandeira-tela__fechar img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  background: none;
+}
+
+.bandeira-tela__aviso {
+  position: absolute;
+  top: 1rem;
+  right: 1.25rem;
+  font-family: var(--fonte-mono);
+  font-size: 0.8rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #fff;
+}
+
 /* duas colunas e mapa pequeno */
 .duas-colunas {
   display: grid;
