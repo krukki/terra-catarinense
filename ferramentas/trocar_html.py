@@ -1,25 +1,25 @@
-"""Troca as URLs do picsum pelas fotos definitivas de assets/ nas paginas.
+"""troca as urls do picsum pelas fotos definitivas de assets/ nas pags
 
-O vinculo entre a vaga e a tag <img> e o seed da URL
-("https://picsum.photos/seed/floripa-centro/800/500" -> vaga "floripa-centro"),
-o mesmo criterio usado pelo manifesto.py. Nada depende de numero de linha,
-entao o HTML pode ter sido editado desde ontem.
+o vinculo entre a vaga e a tag <img> e o seed da url
+("https://picsum.photos/seed/floripa-centro/800/500" -> vaga "floripa-centro")
+o msm criterio usado pelo manifesto.py. nd depende de num de linha
+entao o html pode ter sido editado desde ontem
 
-Antes de trocar, cada vaga passa por tres conferencias — se alguma falhar, a
+antes de trocar cada vaga passa por tres conferencias e se alguma falhar a
 vaga fica como esta e aparece no relatorio:
 
-1. o arquivo existe em assets/;
-2. as dimensoes pedidas na URL batem com as do manifesto (sao as mesmas dos
-   atributos width/height da tag, que e o que segura o CLS);
-3. o JPEG gravado tem exatamente essas dimensoes (precisa do Pillow; sem ele
-   a conferencia e pulada).
+1. o arquivo existe em assets/
+2. as medidas pedidas na url batem c/ as do manifesto (sao as msm dos
+   atributos width/height da tag q e o q segura o cls)
+3. o jpeg gravado tem exatamente essas medidas (precisa do pillow e s/ ele
+   a conferencia e pulada)
 
-Uso:
-    python ferramentas/trocar_html.py --seco      # so mostra o que faria
+uso:
+    python ferramentas/trocar_html.py --seco      # so mostra o q faria
     python ferramentas/trocar_html.py             # troca
     python ferramentas/trocar_html.py --limpar    # troca e tira os <!-- TROCAR: -->
 
-As paginas estao no git, entao da para desfazer tudo com:
+as pags estao no git entao da p/ desfazer td c/:
     git checkout -- *.html
 """
 import io
@@ -134,15 +134,15 @@ def main():
 
 
 def creditos():
-    """Grava o trecho de creditos das fotos.
+    """grava o trecho de creditos das fotos
 
-    O Commons e quase todo CC BY / CC BY-SA: a licenca exige creditar autor,
-    licenca e obra. As fotos escolhidas a mao, de fora do Commons, ficam em
-    fontes_manuais.json e entram aqui no lugar da candidata do Commons — sem
-    isso, regerar a lista apagaria o credito delas.
+    o commons e quase td cc by ou cc by-sa e a licenca exige creditar autor
+    licenca e obra. as fotos escolhidas na mao de fora do commons ficam no
+    fontes_manuais.json e entram aqui no lugar da candidata do commons pq
+    s/ isso gerar a lista de novo apagaria o credito delas
 
-    A lista sai do manifesto inteiro, e nao das vagas trocadas nesta rodada,
-    para dar para regerar a qualquer momento com --creditos.
+    a lista sai do manifesto inteiro e n das vagas trocadas nesta rodada
+    p/ dar p/ gerar de novo a qualquer hora c/ --creditos
     """
     if not os.path.exists(CANDIDATAS):
         print("\n(sem candidatas.json — creditos nao gerados)")
@@ -189,10 +189,10 @@ def creditos():
             '          </li>' % (nome, escapar(arquivo), escapar(detalhe)))
 
     trecho = (
-        "<!-- Creditos das fotos — gerado por ferramentas/trocar_html.py.\n"
-        "     Cole dentro da secao #creditos de curiosidades.html. Nao edite\n"
-        "     aqui: este arquivo e reescrito toda vez que o script roda.\n"
-        "     Para regerar sem tocar no HTML:\n"
+        "<!-- creditos das fotos gerado pelo ferramentas/trocar_html.py\n"
+        "     cole dentro da secao #creditos do curiosidades.html e n edite\n"
+        "     aqui pq este arquivo e reescrito toda vez q o script roda\n"
+        "     p/ gerar de novo s/ mexer no html rode\n"
         "         python ferramentas/trocar_html.py --creditos -->\n"
         '        <ul class="fontes fontes--creditos revelar">\n%s\n        </ul>\n'
         % "\n".join(linhas))

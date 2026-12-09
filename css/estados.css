@@ -1,4 +1,4 @@
-/* estados feitos com radio e checkbox escondidos */
+/* estados feitos c/ radio e checkbox escondidos */
 .banner__estado,
 .estado {
   position: absolute;
@@ -55,7 +55,7 @@
 .banner__controles [class*="--prox-"] { order: 2; }
 .banner__controles .banner__pausa { order: 3; }
 
-/* botao de pausar e seguir */
+/* btn de pausar e seguir */
 .banner__pausa { display: none; }
 
 .banner__prancha:has(#banner-auto:checked):not(:has(#banner-pausa:checked)) .banner__pausa--pausar,
@@ -163,7 +163,7 @@
   }
 }
 
-/* atlas com zoom pela regiao do link */
+/* atlas c/ zoom pela regiao do link */
 .atlas {
   position: relative;
   --escala: 1;
@@ -395,7 +395,7 @@ body:has(#ver-comparadas:target):has(#comparar-a option[value="ararangua"]:check
   }
 }
 
-/* comparador numeros tipados pra fazer conta */
+/* comparador nums tipados p/ fazer conta */
 @property --a-pop { syntax: "<integer>"; inherits: true; initial-value: 0; }
 @property --b-pop { syntax: "<integer>"; inherits: true; initial-value: 0; }
 @property --a-alt { syntax: "<integer>"; inherits: true; initial-value: 0; }
@@ -1280,7 +1280,7 @@ body:has(#ver-comparadas:target):has(#comparar-a option[value="ararangua"]:check
 @property --vence-oeste { syntax: "<integer>"; inherits: true; initial-value: 0; }
 @property --vence-sul { syntax: "<integer>"; inherits: true; initial-value: 0; }
 
-/* cada resposta soma pra uma ou duas regioes */
+/* cada resposta soma p/ uma ou duas regioes */
 .quiz:has(#q1a:checked) { --q1-serra: 1; }
 .quiz:has(#q1b:checked) { --q1-litoral: 1; }
 .quiz:has(#q1c:checked) { --q1-vale: 1; }

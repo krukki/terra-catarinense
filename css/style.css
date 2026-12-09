@@ -1,4 +1,4 @@
-/* reset basico pra tudo comecar do zero */
+/* reset basico p/ td comecar do zero */
 *,
 *::before,
 *::after {
@@ -104,7 +104,7 @@ a:hover { color: var(--cor-destaque); }
   --cor-mapa-linha: #8C8472;
   --relevo-opacidade: 0.3;
 
-  /* escala do clima do frio pro calor */
+  /* escala do clima do frio p/ o calor */
   --clima-1: #2F5D8C;
   --clima-2: #6F9CB8;
   --clima-3: #CFC7A8;
@@ -138,7 +138,7 @@ a:hover { color: var(--cor-destaque); }
   color-scheme: light;
 }
 
-/* tema escuro quando o sistema pede e o botao nao ta marcado */
+/* tema escuro qdo o sistema pede e o btn n ta marcado */
 @media (prefers-color-scheme: dark) {
   :root:not(:has(#tema:checked)) {
     color-scheme: dark;
@@ -177,7 +177,7 @@ a:hover { color: var(--cor-destaque); }
   }
 }
 
-/* tema escuro pelo botao quando o sistema ta claro */
+/* tema escuro pelo btn qdo o sistema ta claro */
 @media not (prefers-color-scheme: dark) {
 :root:has(#tema:checked) {
   color-scheme: dark;
@@ -216,7 +216,7 @@ a:hover { color: var(--cor-destaque); }
 }
 }
 
-/* botao de trocar o tema */
+/* btn de trocar o tema */
 .tema-botao {
   display: grid;
   place-items: center;
@@ -260,7 +260,7 @@ a:hover { color: var(--cor-destaque); }
   :root:not(:has(#tema:checked)) .tema-botao__icone--escuro { display: block; }
 }
 
-/* botao faca nevar do lado do tema */
+/* btn faca nevar do lado do tema */
 .cabecalho__botoes {
   display: flex;
   gap: 0.4rem;
@@ -271,7 +271,7 @@ a:hover { color: var(--cor-destaque); }
   background-color: rgb(140 170 195 / 0.22);
 }
 
-/* camada dos flocos por cima de tudo sem pegar clique */
+/* camada dos flocos por cima de td s/ pegar clique */
 .neve {
   display: none;
   position: fixed;
@@ -315,7 +315,7 @@ a:hover { color: var(--cor-destaque); }
   to { transform: translate(var(--v), 110vh) rotate(240deg); }
 }
 
-/* quem pede menos movimento nao ve neve e o botao some */
+/* quem pede menos movimento n ve neve e o btn some */
 @media (prefers-reduced-motion: reduce) {
   .neve-botao,
   .neve {
@@ -323,7 +323,7 @@ a:hover { color: var(--cor-destaque); }
   }
 }
 
-/* texto base da pagina */
+/* texto base da pag */
 body {
   font-family: var(--fonte-texto);
   line-height: 1.7;
@@ -334,7 +334,7 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
-/* titlos */
+/* titulos */
 h1, h2, h3, h4 {
   font-family: var(--fonte-titulo);
   font-weight: 560;
@@ -422,7 +422,7 @@ strong {
 
 .centralizado .subtitulo-secao { margin-inline: auto; }
 
-/* botoes */
+/* btns */
 .botao {
   display: inline-flex;
   align-items: center;
@@ -481,7 +481,7 @@ strong {
   transform: translateY(0.0625rem) scale(0.98);
 }
 
-/* link com setinha */
+/* link c/ setinha */
 .link-seta {
   display: inline-flex;
   align-items: center;
@@ -526,7 +526,7 @@ strong {
   grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
 }
 
-/* link de pular pro conteudo so aparece no tab */
+/* link de pular p/ o conteudo so aparece no tab */
 .pular-conteudo {
   position: absolute;
   left: 50%;
@@ -554,7 +554,7 @@ strong {
   border-radius: 0.125rem;
 }
 
-/* texto so pra leitor de tela */
+/* texto so p/ leitor de tela */
 .visualmente-oculto {
   position: absolute;
   width: 1px;
@@ -564,7 +564,7 @@ strong {
   white-space: nowrap;
 }
 
-/* ancora nao fica escondida atras do cabecalho */
+/* ancora n fica escondida atras do cabecalho */
 :target { scroll-margin-top: calc(var(--altura-header) + 1.5rem); }
 
 @media (max-width: 26rem) {
@@ -656,7 +656,7 @@ strong {
   .logo { font-size: 1.1rem; }
 }
 
-/* botao do menu no celuar */
+/* btn do menu no celular */
 .menu-botao {
   display: inline-flex;
   align-items: center;
@@ -767,7 +767,7 @@ strong {
   font-style: italic;
 }
 
-/* cabecalho da inicial tranparente sobre a foto e fica solido depois de rolar 8rem */
+/* cabecalho da inicial transparente sobre a foto e fica solido dps de rolar 8rem */
 @keyframes cabecalho-solido {
   from {
     background-color: transparent;
@@ -828,7 +828,7 @@ strong {
   }
 }
 
-/* banner da inicial e topo das paginas internas */
+/* banner da inicial e topo das pags internas */
 .banner,
 .hero-pagina {
   position: relative;
@@ -870,7 +870,7 @@ strong {
   margin-top: 1.75rem;
 }
 
-/* prancha com as fotos que trocam */
+/* prancha c/ as fotos q trocam */
 .banner__prancha {
   position: relative;
   padding: 0.6rem;
@@ -990,13 +990,13 @@ strong {
   color: var(--cor-fundo);
 }
 
-/* banner com foto de fundo */
+/* banner c/ foto de fundo */
 .banner.banner--foto {
   margin-top: calc(-1 * (var(--altura-header) + 0.1875rem));
   padding-block: calc(var(--altura-header) + 0.1875rem + 2.5rem) 16rem;
 }
 
-/* foto e veu somem aos poucos no fundo da pagina sem linha no fim */
+/* foto e veu somem aos poucos no fundo da pag s/ linha no fim */
 .banner--foto .banner__fundo,
 .banner--foto::before,
 .hero-pagina--foto .hero-pagina__fundo,
@@ -1010,7 +1010,7 @@ strong {
   mask-image: var(--dissolve);
 }
 
-/* cartoes de numeros em cima do banner */
+/* cartoes de nums em cima do banner */
 .numeros-faixa {
   position: relative;
   z-index: 2;
@@ -1085,7 +1085,7 @@ strong {
 
 .banner__fundo { object-position: center top; }
 
-/* veu escuro pro texto branco ter contraste */
+/* veu escuro p/ o texto branco ter contraste */
 .banner--foto::before {
   background:
     linear-gradient(180deg, rgb(var(--cor-veu) / 0.6), transparent 9rem),
@@ -1123,7 +1123,7 @@ strong {
   width: min(100%, 19rem);
 }
 
-/* secoes da pagina */
+/* secoes da pag */
 .secao { padding-block: 3.5rem; }
 
 .secao--clara {
@@ -1150,7 +1150,7 @@ strong {
   color: var(--cor-texto-suave);
 }
 
-/* topo das pajinas internas */
+/* topo das pags internas */
 .hero-pagina h1 { max-width: 18ch; }
 
 .hero-pagina p {
@@ -1167,7 +1167,7 @@ strong {
   background-color: currentColor;
 }
 
-/* topo com foto igual o banner da inicial */
+/* topo c/ foto igual o banner da inicial */
 .hero-pagina--foto {
   display: flex;
   align-items: flex-end;
@@ -1265,7 +1265,7 @@ strong {
   color: var(--cor-texto-suave);
 }
 
-/* caixinha de voce sabia */
+/* caixinha de vc sabia */
 .voce-sabia {
   margin-top: 2rem;
   padding: 1.15rem 1.25rem;
@@ -1485,7 +1485,7 @@ strong {
   color: var(--cor-destaque);
 }
 
-/* cartas que viram */
+/* cartas q viram */
 .flip-card {
   position: relative;
   min-height: 18rem;
@@ -1869,7 +1869,7 @@ strong {
 
 .rota-parada > g { transform: scale(calc(1 / var(--zoom-texto))); }
 
-/* atlas da pagina de cidades */
+/* atlas da pag de cidades */
 .atlas {
   display: grid;
   gap: 2rem;
@@ -1931,7 +1931,7 @@ strong {
   color: var(--cor-branco);
 }
 
-/* moldura do mapa com cantinhos */
+/* moldura do mapa c/ cantinhos */
 .atlas__quadro {
   position: relative;
   overflow: hidden;
@@ -2004,7 +2004,7 @@ strong {
   transition: width 0.3s ease;
 }
 
-/* botao de voltar o mapa pro todo */
+/* btn de voltar o mapa p/ o todo */
 .atlas__recentrar {
   display: none;
   position: absolute;
@@ -2039,7 +2039,7 @@ strong {
   color: var(--cor-texto-suave);
 }
 
-/* lejenda das camadas de clima */
+/* legenda das camadas de clima */
 .atlas__legenda {
   margin-top: 0.75rem;
   padding: 0.75rem 0.9rem;
@@ -2095,7 +2095,7 @@ strong {
 .escala-clima__cor--4 { background-color: var(--clima-4); }
 .escala-clima__cor--5 { background-color: var(--clima-5); }
 
-/* botoes das regioes */
+/* btns das regioes */
 .regiao-botoes {
   display: flex;
   flex-wrap: wrap;
@@ -2129,7 +2129,7 @@ strong {
   min-width: 0;
 }
 
-/* painel com os dados da regiao */
+/* painel c/ os dados da regiao */
 .painel-regiao {
   display: none;
   background-color: var(--cor-superficie);
@@ -2469,7 +2469,7 @@ strong {
   to   { opacity: 1; transform: none; }
 }
 
-/* lista com setinhas */
+/* lista c/ setinhas */
 .lista-topicos {
   display: grid;
   gap: 0.85rem;
@@ -2646,7 +2646,7 @@ tbody tr:last-child td {
   overflow-wrap: anywhere;
 }
 
-/* quiz de qual regiao combina com voce */
+/* quiz de qual regiao combina c/ vc */
 .quiz__cartao {
   max-width: 44rem;
   padding: 1.5rem 1.35rem 1.35rem;
@@ -3065,7 +3065,7 @@ tbody tr:last-child td {
 
 .rodape__lista a:hover { text-decoration: underline; }
 
-/* passaporte com carinbos das paginas */
+/* passaporte c/ carimbos das pags */
 .passaporte {
   display: grid;
   gap: 1rem;
@@ -3142,7 +3142,7 @@ tbody tr:last-child td {
   color: var(--cor-areia);
 }
 
-/* botao de voltar pro topo aparece depois de rolar */
+/* btn de voltar p/ o topo aparece dps de rolar */
 .voltar-topo {
   position: fixed;
   right: 1rem;
@@ -3188,7 +3188,7 @@ tbody tr:last-child td {
   color: var(--cor-branco);
 }
 
-/* coisas que aparecem ao rolar */
+/* coisas q aparecem ao rolar */
 @supports (animation-timeline: view()) {
   @media (prefers-reduced-motion: no-preference) {
     .revelar {
@@ -3605,7 +3605,7 @@ tbody tr:last-child td {
   stroke-linejoin: round;
 }
 
-/* no celular so os pinos sem nome */
+/* no celular so os pinos s/ nome */
 @media (max-width: 47.99rem) {
   .imigracao__pino text { display: none; }
 }
@@ -3648,7 +3648,7 @@ tbody tr:last-child td {
 .imigracao__cor[data-povo="italiana"] { background-color: var(--imig-italiana); }
 .imigracao__cor[data-povo="gaucha"] { background-color: var(--imig-gaucha); }
 
-/* pino com a cor do povo que fundou */
+/* pino c/ a cor do povo q fundou */
 .imigracao__pino[data-povo="vicentista"] circle { fill: var(--imig-vicentista); }
 .imigracao__pino[data-povo="tropeiro"] circle { fill: var(--imig-tropeiro); }
 .imigracao__pino[data-povo="alema"] circle { fill: var(--imig-alema); }
@@ -3673,7 +3673,7 @@ tbody tr:last-child td {
 }
 
 
-/* tranzicao entre paginas so o conteudo mexe */
+/* transicao entre pags so o conteudo mexe */
 @media (prefers-reduced-motion: no-preference) {
   @view-transition {
     navigation: auto;
@@ -3698,7 +3698,7 @@ main { view-transition-name: conteudo; }
   from { opacity: 0; transform: translateY(0.75rem); }
 }
 
-/* menos movimento pra quem pediu */
+/* menos movimento p/ quem pediu */
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
 
@@ -3711,7 +3711,7 @@ main { view-transition-name: conteudo; }
   }
 }
 
-/* inpressao sem cor e sem botoes */
+/* impressao s/ cor e s/ btns */
 @media print {
   .cabecalho,
   .banner__controles,
