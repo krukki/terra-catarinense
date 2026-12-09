@@ -1,20 +1,19 @@
-"""Aplica ferramentas/escolhas.json de volta em candidatas.json.
+"""aplica o ferramentas/escolhas.json de volta no candidatas.json
 
-A folha de contato (contato.html) devolve uma lista
-[{seed, escolhida, arquivo}, ...] — é isso que o botao "Baixar escolhas.json"
-grava. Aqui essa lista volta para o candidatas.json, que e o arquivo lido
-pelo baixar_imagens.py.
+a folha de contato (contato.html) devolve uma lista de {seed escolhida arquivo}
+q e o q o btn "Baixar escolhas.json" grava. aqui essa lista volta p/ o
+candidatas.json q e o arquivo lido pelo baixar_imagens.py
 
-O casamento e feito pelo NOME DO ARQUIVO, nao pelo indice: o repontuar.py
-reordena as candidatas de cada vaga, entao um indice anotado ontem pode
-apontar para outra foto hoje. O indice so entra em campo quando a folha nao
-trouxe o nome.
+o casamento e feito pelo nome do arquivo e n pelo indice pq o repontuar.py
+reordena as candidatas de cada vaga entao um indice anotado ontem pode
+apontar p/ outra foto hj. o indice so entra em campo qdo a folha n
+trouxe o nome
 
-Vaga cuja escolha mudou tem o JPEG de assets/ apagado, porque o
-baixar_imagens.py pula vaga cujo destino ja existe — sem apagar, a foto nova
-nunca seria gravada.
+vaga cuja escolha mudou tem o jpeg de assets/ apagado pq o
+baixar_imagens.py pula vaga cujo destino ja existe e s/ apagar a foto nova
+nunca seria gravada
 
-Uso:
+uso:
     python ferramentas/aplicar_escolhas.py                     # aplica
     python ferramentas/aplicar_escolhas.py --seco              # so mostra
     python ferramentas/aplicar_escolhas.py ~/Downloads/escolhas.json
@@ -42,7 +41,7 @@ def carregar(caminho):
 
 
 def indice_da_escolha(vaga, pedido):
-    """Devolve (indice, motivo) para o que a folha de contato pediu."""
+    """devolve (indice motivo) p/ o q a folha de contato pediu"""
     arquivo = pedido.get("arquivo")
     if arquivo:
         for i, c in enumerate(vaga["candidatas"]):

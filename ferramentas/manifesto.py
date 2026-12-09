@@ -1,8 +1,8 @@
-"""Gera ferramentas/imagens.json — o manifesto das 58 vagas de imagem.
+"""gera o ferramentas/imagens.json q e o manifesto das 58 vagas de img
 
-A chave de cada vaga é o seed da URL do picsum (ex.: "sc-serra-geada"):
-é único, estável, e não muda quando o HTML é editado — ao contrário do
-número da linha.
+a chave de cada vaga e o seed da url do picsum (ex: "sc-serra-geada")
+q e unico e estavel e n muda qdo o html e editado ao contrario do
+num da linha
 """
 import io
 import json

@@ -1,10 +1,10 @@
-"""Gera ferramentas/contato.html — a folha de contato para aprovação.
+"""gera o ferramentas/contato.html q e a folha de contato p/ aprovacao
 
-Mostra, para cada uma das 58 vagas: a foto escolhida, o texto alt que ela
-precisa honrar, autor e licença, e as alternativas. Clicar numa alternativa
-troca a escolha; o botão no topo copia o resultado para colar de volta.
+mostra p/ cada uma das 58 vagas a foto escolhida o texto alt q ela
+precisa honrar o autor a licenca e as alternativas. clicar numa alternativa
+troca a escolha e o btn no topo copia o resultado p/ colar de volta
 
-A escolha é gravada em ferramentas/escolhas.json pelo botão "baixar".
+a escolha e gravada em ferramentas/escolhas.json pelo btn "baixar"
 """
 import io
 import json

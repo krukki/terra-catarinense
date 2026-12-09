@@ -1,14 +1,14 @@
-"""Baixa as fotos escolhidas do Commons e grava nas dimensões exatas da vaga.
+"""baixa as fotos escolhidas do commons e grava nas medidas exatas da vaga
 
-Por que recortar aqui e não confiar no Commons: o Special:FilePath?width=
-entrega a imagem já reduzida, mas nunca recortada — o farol de Laguna vem
-960x1446 (retrato) para uma vaga 800x500 (deitada). Gerar exatamente as
-dimensões dos atributos width/height do HTML é o que mantém o CLS
-protegido.
+pq recortar aqui e n confiar no commons: o Special:FilePath?width=
+entrega a img ja reduzida mas nunca recortada. o farol de laguna vem
+960x1446 (retrato) p/ uma vaga 800x500 (deitada). gerar exatamente as
+medidas dos atributos width/height do html e o q mantem o cls
+protegido
 
-Uso:
-    python ferramentas/baixar_imagens.py            # só o que falta
-    python ferramentas/baixar_imagens.py --refazer  # todos de novo
+uso:
+    python ferramentas/baixar_imagens.py            # so o q falta
+    python ferramentas/baixar_imagens.py --refazer  # tds de novo
 """
 import io
 import json

@@ -1,19 +1,19 @@
-"""Busca candidatas no Wikimedia Commons para cada vaga do manifesto.
+"""busca candidatas no wikimedia commons p/ cada vaga do manifesto
 
-Escreve ferramentas/candidatas.json. Pode ser interrompido e retomado.
+escreve o ferramentas/candidatas.json. pode ser interrompido e retomado
 
-Duas fontes de candidatas, nessa ordem de preferência:
+duas fontes de candidatas nessa ordem de preferencia:
 
-1. CATEGORIAS — o Commons tem categorias curadas por lugar e por assunto
-   ("Category:Serra do Rio do Rastro"). É de longe a fonte mais limpa.
-2. BUSCA TEXTUAL — complementa, mas puxa muito PDF e livro digitalizado,
-   porque o Commons indexa o texto dentro deles.
+1. categorias: o commons tem categorias curadas por lugar e por assunto
+   ("Category:Serra do Rio do Rastro"). e de longe a fonte mais limpa
+2. busca textual: complementa mas puxa mt pdf e livro digitalizado
+   pq o commons indexa o texto dentro deles
 
-As candidatas são pontuadas (orientação, resolução, palavra-chave no nome)
-e as suspeitas de não serem fotografia levam penalidade.
+as candidatas ganham pontos (orientacao resolucao e palavra-chave no nome)
+e as suspeitas de n serem fotografia levam penalidade
 
-A API devolve HTTP 429 em rajada, então há pausa entre chamadas e um
-User-Agent identificando o projeto, como pede a política da Wikimedia.
+a api devolve http 429 em rajada entao tem pausa entre chamadas e um
+user-agent q identifica o projeto como pede a politica da wikimedia
 """
 import io
 import json
@@ -138,7 +138,7 @@ def serve(c, vaga):
 
 
 def pontuar(c, vaga, palavras):
-    """Maior é melhor. Orientação pesa mais que resolução."""
+    """maior e melhor e orientacao pesa mais q resolucao"""
     p = 0.0
 
     prop_vaga = vaga["largura"] / vaga["altura"]

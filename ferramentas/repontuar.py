@@ -1,12 +1,12 @@
-"""Repontua as candidatas já baixadas, sem novas chamadas à API.
+"""repontua as candidatas ja baixadas s/ novas chamadas a api
 
-Motivo: a primeira versão do bônus geográfico procurava " sc " com espaços
-e não reconhecia "URUBICI-SC" nem "Florianópolis". Resultado: numa vaga de
-campos de altitude catarinenses, uma foto de Itatiaia (Rio de Janeiro)
-ganhou de quatro fotos de Urubici.
+motivo: a primeira versao do bonus geografico procurava " sc " c/ espacos
+e n reconhecia "URUBICI-SC" nem "Florianópolis". resultado: numa vaga de
+campos de altitude catarinenses uma foto de itatiaia (rio de janeiro)
+ganhou de quatro fotos de urubici
 
-Aqui o vínculo com Santa Catarina passa a valer muito, e qualquer indício
-de outro estado brasileiro passa a penalizar.
+aqui o vinculo c/ santa catarina passa a valer mt e qualquer indicio
+de outro estado brasileiro passa a penalizar
 """
 import io
 import json
