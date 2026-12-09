@@ -189,10 +189,10 @@ def creditos():
             '          </li>' % (nome, escapar(arquivo), escapar(detalhe)))
 
     trecho = (
-        "<!-- Creditos das fotos — gerado por ferramentas/trocar_html.py.\n"
-        "     Cole dentro da secao #creditos de curiosidades.html. Nao edite\n"
-        "     aqui: este arquivo e reescrito toda vez que o script roda.\n"
-        "     Para regerar sem tocar no HTML:\n"
+        "<!-- creditos das fotos gerado pelo ferramentas/trocar_html.py\n"
+        "     cole dentro da secao #creditos do curiosidades.html e nao edite\n"
+        "     aqui porque este arquivo e reescrito toda vez que o script roda\n"
+        "     pra gerar de novo sem mexer no html rode\n"
         "         python ferramentas/trocar_html.py --creditos -->\n"
         '        <ul class="fontes fontes--creditos revelar">\n%s\n        </ul>\n'
         % "\n".join(linhas))
