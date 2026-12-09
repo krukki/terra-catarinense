@@ -1,5 +1,4 @@
-
-
+/* estados feitos com radio e checkbox escondidos */
 .banner__estado,
 .estado {
   position: absolute;
@@ -15,17 +14,14 @@
   opacity: 1;
 }
 
-.banner__legenda {
-  display: grid;
-}
+.banner__legenda { display: grid; }
 
 .banner__legenda-item {
   grid-area: 1 / 1;
   opacity: 0;
 }
 
-/* Foto escolhida à mão: as outras somem também para leitores de tela
-   (visibility). Na rotação automática as três continuam disponíveis. */
+/* foto escolhida na mao esconde as outras ate do leitor de tela */
 .banner__prancha:has(#banner-1:checked, #banner-2:checked, #banner-3:checked) :is(.banner__slide, .banner__legenda-item) {
   opacity: 0;
   visibility: hidden;
@@ -46,9 +42,8 @@
   background-color: var(--cor-destaque);
 }
 
-.banner__seta {
-  display: none;
-}
+/* setas mostram so a anterior e a proxima */
+.banner__seta { display: none; }
 
 .banner__prancha:has(#banner-auto:checked, #banner-1:checked) :is(.banner__seta--para-3, .banner__seta--prox-2),
 .banner__prancha:has(#banner-2:checked) :is(.banner__seta--para-1, .banner__seta--prox-3),
@@ -60,9 +55,8 @@
 .banner__controles [class*="--prox-"] { order: 2; }
 .banner__controles .banner__pausa { order: 3; }
 
-.banner__pausa {
-  display: none;
-}
+/* botao de pausar e seguir */
+.banner__pausa { display: none; }
 
 .banner__prancha:has(#banner-auto:checked):not(:has(#banner-pausa:checked)) .banner__pausa--pausar,
 .banner__prancha:has(#banner-auto:checked):has(#banner-pausa:checked) .banner__pausa--seguir,
@@ -79,6 +73,7 @@
   outline-offset: 0.125rem;
 }
 
+/* fotos trocam sozinhas a cada 6s */
 @media (prefers-reduced-motion: no-preference) {
   .banner__prancha:has(#banner-auto:checked) :is(.banner__slide, .banner__legenda-item) {
     opacity: 0;
@@ -118,17 +113,17 @@
 }
 
 @keyframes banner-ciclo {
-  0%      { opacity: 0; }
-  5%      { opacity: 1; }
-  33.33%  { opacity: 1; }
-  38.33%  { opacity: 0; }
-  100%    { opacity: 0; }
+  0% { opacity: 0; }
+  5% { opacity: 1; }
+  33.33% { opacity: 1; }
+  38.33% { opacity: 0; }
+  100% { opacity: 0; }
 }
 
 @keyframes banner-zoom {
-  0%      { transform: scale(1.04); }
-  38.33%  { transform: scale(1); }
-  100%    { transform: scale(1); }
+  0% { transform: scale(1.04); }
+  38.33% { transform: scale(1); }
+  100% { transform: scale(1); }
 }
 
 @keyframes banner-ponto {
@@ -137,6 +132,7 @@
   35.83%, 100% { height: 0.125rem; background-color: var(--cor-borda); }
 }
 
+/* zoom do mapa conforme a largura */
 @property --escala {
   syntax: "<number>";
   inherits: true;
@@ -167,6 +163,7 @@
   }
 }
 
+/* atlas com zoom pela regiao do link */
 .atlas {
   position: relative;
   --escala: 1;
@@ -183,27 +180,21 @@
   height: 0;
 }
 
-.mapa-camada {
-  transition: transform 0.75s cubic-bezier(0.65, 0, 0.35, 1);
-}
+.mapa-camada { transition: transform 0.75s cubic-bezier(0.65, 0, 0.35, 1); }
 
-.atlas__escala-rotulo {
-  counter-reset: km var(--km-escala);
-}
+.atlas__escala-rotulo { counter-reset: km var(--km-escala); }
 
-.atlas__escala-rotulo::after {
-  content: counter(km) " km";
-}
+.atlas__escala-rotulo::after { content: counter(km) " km"; }
 
-.atlas__escala-barra {
-  width: calc(var(--km-escala) * var(--zoom) * 100 / 111.2 * 1px);
-}
+.atlas__escala-barra { width: calc(var(--km-escala) * var(--zoom) * 100 / 111.2 * 1px); }
 
+/* foco do teclado no rotulo */
 .estado:focus-visible + label {
   outline: 0.1875rem solid var(--cor-destaque);
   outline-offset: 0.125rem;
 }
 
+/* regiao escolhida fica destacada e o litoral e o padrao */
 .atlas:has(#regiao-litoral:target, #cidade-florianopolis:target, #cidade-sao-jose:target, #cidade-balneario-camboriu:target, #cidade-itajai:target, #cidade-bombinhas:target, #cidade-garopaba:target) :is([data-regiao="litoral"], [data-rotulo="litoral"], [data-regiao-pino="litoral"], [data-painel="litoral"]),
 .atlas:not(:has(.atlas__alvo:not(.atlas__alvo--comparar):target)) :is([data-regiao="litoral"], [data-rotulo="litoral"], [data-regiao-pino="litoral"], [data-painel="litoral"]),
 .atlas:has(#regiao-vale:target, #cidade-blumenau:target, #cidade-pomerode:target, #cidade-brusque:target, #cidade-timbo:target, #cidade-indaial:target) :is([data-regiao="vale"], [data-rotulo="vale"], [data-regiao-pino="vale"], [data-painel="vale"]),
@@ -211,9 +202,7 @@
 .atlas:has(#regiao-serra:target, #cidade-lages:target, #cidade-sao-joaquim:target, #cidade-urubici:target, #cidade-urupema:target, #cidade-bom-jardim-da-serra:target) :is([data-regiao="serra"], [data-rotulo="serra"], [data-regiao-pino="serra"], [data-painel="serra"]),
 .atlas:has(#regiao-oeste:target, #cidade-chapeco:target, #cidade-concordia:target, #cidade-xanxere:target, #cidade-sao-miguel-do-oeste:target) :is([data-regiao="oeste"], [data-rotulo="oeste"], [data-regiao-pino="oeste"], [data-painel="oeste"]),
 .atlas:has(#regiao-sul:target, #cidade-criciuma:target, #cidade-tubarao:target, #cidade-laguna:target, #cidade-ararangua:target) :is([data-regiao="sul"], [data-rotulo="sul"], [data-regiao-pino="sul"], [data-painel="sul"]) {
-  &.regiao {
-    fill: var(--cor-principal);
-  }
+  &.regiao { fill: var(--cor-principal); }
 
   &.mapa-rotulo {
     fill: var(--cor-destaque);
@@ -225,9 +214,7 @@
     stroke: var(--cor-fundo);
   }
 
-  &.pino :is(.pino__nome, .pino__corpo) {
-    opacity: 1;
-  }
+  &.pino :is(.pino__nome, .pino__corpo) { opacity: 1; }
 
   &.regiao-botao {
     background-color: var(--cor-principal);
@@ -235,21 +222,16 @@
     color: var(--cor-sobre-principal);
   }
 
-  &.painel-regiao {
-    display: block;
-  }
+  &.painel-regiao { display: block; }
 
-  .atlas:has(#camada-verao:checked, #camada-inverno:checked) &.regiao {
-    stroke-width: 2.5;
-  }
+  .atlas:has(#camada-verao:checked, #camada-inverno:checked) &.regiao { stroke-width: 2.5; }
 }
 
+/* zoom e posicao de cada regiao */
 .atlas:has(.atlas__alvo:not(.atlas__alvo--comparar):target) {
   --km-escala: 50;
 
-  & .mapa-camada {
-    transform: var(--camada);
-  }
+  & .mapa-camada { transform: var(--camada); }
 }
 
 .atlas:has(#regiao-litoral:target, #cidade-florianopolis:target, #cidade-sao-jose:target, #cidade-balneario-camboriu:target, #cidade-itajai:target, #cidade-bombinhas:target, #cidade-garopaba:target) {
@@ -282,6 +264,7 @@
   --camada: translate(-479.23px, -339.17px) scale(1.8310);
 }
 
+/* pino da cidade escolhida ou comparada pisca */
 .atlas:has(#cidade-florianopolis:target) .pino[data-pino="florianopolis"],
 .atlas:has(#cidade-sao-jose:target) .pino[data-pino="sao-jose"],
 .atlas:has(#cidade-balneario-camboriu:target) .pino[data-pino="balneario-camboriu"],
@@ -309,26 +292,7 @@
 .atlas:has(#cidade-criciuma:target) .pino[data-pino="criciuma"],
 .atlas:has(#cidade-tubarao:target) .pino[data-pino="tubarao"],
 .atlas:has(#cidade-laguna:target) .pino[data-pino="laguna"],
-.atlas:has(#cidade-ararangua:target) .pino[data-pino="ararangua"] {
-  & .pino__marca {
-    fill: var(--cor-destaque);
-    stroke: var(--cor-fundo);
-    stroke-width: 6;
-    stroke-opacity: 0.8;
-    paint-order: stroke;
-    animation: pino-pulso 1.4s ease-in-out 3;
-  }
-
-  & .pino__nome {
-    opacity: 1;
-    font-weight: 700;
-  }
-
-  & .pino__corpo {
-    opacity: 1;
-  }
-}
-
+.atlas:has(#cidade-ararangua:target) .pino[data-pino="ararangua"],
 body:has(#ver-comparadas:target):has(#comparar-a option[value="florianopolis"]:checked, #comparar-b option[value="florianopolis"]:checked) .pino[data-pino="florianopolis"],
 body:has(#ver-comparadas:target):has(#comparar-a option[value="sao-jose"]:checked, #comparar-b option[value="sao-jose"]:checked) .pino[data-pino="sao-jose"],
 body:has(#ver-comparadas:target):has(#comparar-a option[value="balneario-camboriu"]:checked, #comparar-b option[value="balneario-camboriu"]:checked) .pino[data-pino="balneario-camboriu"],
@@ -371,11 +335,10 @@ body:has(#ver-comparadas:target):has(#comparar-a option[value="ararangua"]:check
     font-weight: 700;
   }
 
-  & .pino__corpo {
-    opacity: 1;
-  }
+  & .pino__corpo { opacity: 1; }
 }
 
+/* camadas de clima no verao e no inverno */
 .atlas:has(#camada-verao:checked) .regiao[data-regiao] { fill: var(--clima-5); }
 .atlas:has(#camada-verao:checked) .regiao[data-regiao="serra"] { fill: var(--clima-4); }
 
@@ -383,6 +346,7 @@ body:has(#ver-comparadas:target):has(#comparar-a option[value="ararangua"]:check
 .atlas:has(#camada-inverno:checked) .regiao[data-regiao="litoral"] { fill: var(--clima-3); }
 .atlas:has(#camada-inverno:checked) .regiao[data-regiao="serra"] { fill: var(--clima-1); }
 
+/* rotas mostram a linha e os nomes das paradas */
 .atlas:has(#modo-rota:checked):has(#rota-germanica:checked) {
   & .rota-linha[data-rota="germanica"],
   & .rota-paradas [data-rota="germanica"],
@@ -431,6 +395,7 @@ body:has(#ver-comparadas:target):has(#comparar-a option[value="ararangua"]:check
   }
 }
 
+/* comparador numeros tipados pra fazer conta */
 @property --a-pop { syntax: "<integer>"; inherits: true; initial-value: 0; }
 @property --b-pop { syntax: "<integer>"; inherits: true; initial-value: 0; }
 @property --a-alt { syntax: "<integer>"; inherits: true; initial-value: 0; }
@@ -466,6 +431,7 @@ body:has(#ver-comparadas:target):has(#comparar-a option[value="ararangua"]:check
 @property --alt-igual { syntax: "<integer>"; inherits: true; initial-value: 0; }
 @property --dist { syntax: "<integer>"; inherits: true; initial-value: 0; }
 
+/* cidade a e cidade b vem das mesmas variaveis */
 .comparador {
   --a-nome: var(--c-nome);
   --a-regiao: var(--c-regiao);
@@ -530,6 +496,7 @@ body:has(#ver-comparadas:target):has(#comparar-a option[value="ararangua"]:check
   counter-reset: dist var(--dist) difmil var(--dif-alt-mil) difresto var(--dif-alt-resto) difinv var(--dif-inv);
 }
 
+/* textos do comparador */
 @counter-style tres-digitos {
   system: extends decimal;
   pad: 3 "0";
@@ -565,14 +532,8 @@ body:has(#ver-comparadas:target):has(#comparar-a option[value="ararangua"]:check
 [data-cmp="a-inverno"] .escala-clima__cor { background-color: var(--a-cor-inverno); }
 [data-cmp="b-inverno"] .escala-clima__cor { background-color: var(--b-cor-inverno); }
 
-[data-cmp$="verao"] .escala-clima__cor,
-[data-cmp$="inverno"] .escala-clima__cor {
-  display: inline-block;
-}
-
-.comparador__selo {
-  display: none;
-}
+/* selo de quem ganha em cada linha */
+.comparador__selo { display: none; }
 
 @container style(--vence-a-pop: 1) { [data-selo="a-pop"] { display: inline-block; } [data-cmp="a-pop"] { font-weight: 600; } }
 @container style(--vence-b-pop: 1) { [data-selo="b-pop"] { display: inline-block; } [data-cmp="b-pop"] { font-weight: 600; } }
@@ -585,13 +546,10 @@ body:has(#ver-comparadas:target):has(#comparar-a option[value="ararangua"]:check
 @container style(--vence-a-inverno: 1) { [data-selo="a-inverno"] { display: inline-block; } [data-cmp="a-inverno"] { font-weight: 600; } }
 @container style(--vence-b-inverno: 1) { [data-selo="b-inverno"] { display: inline-block; } [data-cmp="b-inverno"] { font-weight: 600; } }
 
-.cmp-frase {
-  display: none;
-}
+/* frases do resumo */
+.cmp-frase { display: none; }
 
-.cmp-frase--sempre {
-  display: inline;
-}
+.cmp-frase--sempre { display: inline; }
 
 .cmp-dist::before { content: counter(dist); }
 .cmp-dif-inv::before { content: counter(difinv); }
@@ -608,6 +566,7 @@ body:has(#ver-comparadas:target):has(#comparar-a option[value="ararangua"]:check
 @container style(--mesma-regiao: 0) and style(--vence-a-inverno: 1) { [data-frase="inv-a"] { display: inline; } }
 @container style(--mesma-regiao: 0) and style(--vence-b-inverno: 1) { [data-frase="inv-b"] { display: inline; } }
 
+/* dados de cada cidade */
 .comparador:has(#comparar-a option[value="florianopolis"]:checked),
 .comparador:has(#comparar-b option[value="florianopolis"]:checked) > :not(.comparador__escolha) {
   --c-nome: "Florianópolis";
@@ -1168,6 +1127,7 @@ body:has(#ver-comparadas:target):has(#comparar-a option[value="ararangua"]:check
   --c-lon: -49.486;
 }
 
+/* calendario mostra so o mes escolhido */
 @supports selector(:has(a)) {
   .calendario__mes,
   [data-mes-status] {
@@ -1205,6 +1165,7 @@ body:has(#ver-comparadas:target):has(#comparar-a option[value="ararangua"]:check
   display: inline;
 }
 
+/* filtro da galeria */
 .galeria-filtrada:has(#filtro-litoral:checked) .galeria__item:not([data-categoria="litoral"]),
 .galeria-filtrada:has(#filtro-serra:checked) .galeria__item:not([data-categoria="serra"]),
 .galeria-filtrada:has(#filtro-cidades:checked) .galeria__item:not([data-categoria="cidades"]),
@@ -1212,6 +1173,7 @@ body:has(#ver-comparadas:target):has(#comparar-a option[value="ararangua"]:check
   display: none;
 }
 
+/* quiz uma pergunta por vez */
 .quiz__pergunta,
 [data-passo-rotulo],
 .quiz__voltar,
@@ -1220,9 +1182,7 @@ body:has(#ver-comparadas:target):has(#comparar-a option[value="ararangua"]:check
   display: none;
 }
 
-.quiz__passo {
-  visibility: hidden;
-}
+.quiz__passo { visibility: hidden; }
 
 .quiz:not(:has(#passo-1:checked)) {
   & :is([data-pergunta="1"], [data-voltar="1"], [data-proxima="1"]) { display: flex; }
@@ -1300,6 +1260,7 @@ body:has(#ver-comparadas:target):has(#comparar-a option[value="ararangua"]:check
 .quiz:has(#passo-5:checked) .quiz__cartao { display: none; }
 .quiz:has(#passo-5:checked) .quiz__resultados { display: grid; }
 
+/* pontos de cada regiao no quiz */
 @property --pts-litoral { syntax: "<integer>"; inherits: true; initial-value: 0; }
 @property --pts-vale { syntax: "<integer>"; inherits: true; initial-value: 0; }
 @property --pts-norte { syntax: "<integer>"; inherits: true; initial-value: 0; }
@@ -1319,6 +1280,7 @@ body:has(#ver-comparadas:target):has(#comparar-a option[value="ararangua"]:check
 @property --vence-oeste { syntax: "<integer>"; inherits: true; initial-value: 0; }
 @property --vence-sul { syntax: "<integer>"; inherits: true; initial-value: 0; }
 
+/* cada resposta soma pra uma ou duas regioes */
 .quiz:has(#q1a:checked) { --q1-serra: 1; }
 .quiz:has(#q1b:checked) { --q1-litoral: 1; }
 .quiz:has(#q1c:checked) { --q1-vale: 1; }
@@ -1340,6 +1302,7 @@ body:has(#ver-comparadas:target):has(#comparar-a option[value="ararangua"]:check
 .quiz:has(#q5c:checked) { --q5-sul: 1; }
 .quiz:has(#q5d:checked) { --q5-norte: 1; }
 
+/* soma os pontos e acha quem venceu */
 .quiz {
   --pts-litoral: calc(var(--q1-litoral, 0) + var(--q2-litoral, 0) + var(--q3-litoral, 0) + var(--q4-litoral, 0) + var(--q5-litoral, 0));
   --pts-vale: calc(var(--q1-vale, 0) + var(--q2-vale, 0) + var(--q3-vale, 0) + var(--q4-vale, 0) + var(--q5-vale, 0));
@@ -1361,9 +1324,8 @@ body:has(#ver-comparadas:target):has(#comparar-a option[value="ararangua"]:check
   --vence-sul: clamp(0, var(--peso-sul) - max(var(--peso-litoral), var(--peso-vale), var(--peso-norte), var(--peso-serra), var(--peso-oeste)), 1);
 }
 
-.quiz__resultado {
-  grid-area: 1 / 1;
-}
+/* so o resultado vencedor aparece */
+.quiz__resultado { grid-area: 1 / 1; }
 [data-resultado="litoral"] { z-index: var(--peso-litoral); }
 [data-resultado="vale"] { z-index: var(--peso-vale); }
 [data-resultado="norte"] { z-index: var(--peso-norte); }
@@ -1380,28 +1342,14 @@ body:has(#ver-comparadas:target):has(#comparar-a option[value="ararangua"]:check
   @container style(--vence-sul: 0) { [data-resultado="sul"] { display: none; } }
 }
 
+/* teste de conhecimento cada certa soma 1 no contador */
+.teste__form { counter-reset: acertos; }
 
-/* ==========================================================================
-   Teste de conhecimento (curiosidades): nota com contador CSS
-   Cada alternativa certa marcada soma 1; o placar vem depois das
-   perguntas no HTML, então já lê o total. "Ver resultado" (#teste-ver)
-   mostra o placar e o gabarito de cada pergunta.
-   ========================================================================== */
-.teste__form {
-  counter-reset: acertos;
-}
+.teste__form input[data-certa]:checked { counter-increment: acertos; }
 
-.teste__form input[data-certa]:checked {
-  counter-increment: acertos;
-}
+.teste__nota::before { content: counter(acertos); }
 
-.teste__nota::before {
-  content: counter(acertos);
-}
-
-.teste__form:has(#teste-ver:checked) :is(.teste__placar, .teste__retorno) {
-  display: block;
-}
+.teste__form:has(#teste-ver:checked) :is(.teste__placar, .teste__retorno) { display: block; }
 
 .teste__form:has(#teste-ver:checked) .teste__ver-mostrar { display: none; }
 .teste__form:has(#teste-ver:checked) .teste__ver-esconder { display: inline; }
@@ -1412,7 +1360,7 @@ body:has(#ver-comparadas:target):has(#comparar-a option[value="ararangua"]:check
   display: inline;
 }
 
-/* No gabarito: a alternativa certa ganha borda, a errada escolhida fica riscada */
+/* no gabarito a certa ganha borda e a errada fica riscada */
 .teste__form:has(#teste-ver:checked) .teste__opcao:has([data-certa]) {
   border-color: var(--cor-principal);
   border-width: 0.125rem;
@@ -1422,38 +1370,21 @@ body:has(#ver-comparadas:target):has(#comparar-a option[value="ararangua"]:check
   text-decoration: line-through;
 }
 
-/* ==========================================================================
-   Mapa da ocupação por época (cultura): cada rádio #ep-N pinta as regiões
-   já ocupadas naquela época, mostra os pinos fundados até ela e o texto.
-   Gerado à mão a partir da tabela época → região → povo.
-   ========================================================================== */
-.imigracao:has(#ep-1:checked) #i-litoral { fill: var(--imig-acoriana); }
-.imigracao:has(#ep-1:checked) #i-sul { fill: var(--imig-acoriana); }
-.imigracao:has(#ep-2:checked) #i-litoral { fill: var(--imig-acoriana); }
-.imigracao:has(#ep-2:checked) #i-sul { fill: var(--imig-acoriana); }
-.imigracao:has(#ep-2:checked) #i-serra { fill: var(--imig-tropeiro); }
-.imigracao:has(#ep-3:checked) #i-litoral { fill: var(--imig-acoriana); }
-.imigracao:has(#ep-3:checked) #i-sul { fill: var(--imig-acoriana); }
-.imigracao:has(#ep-3:checked) #i-serra { fill: var(--imig-tropeiro); }
-.imigracao:has(#ep-3:checked) #i-vale { fill: var(--imig-alema); }
-.imigracao:has(#ep-3:checked) #i-norte { fill: var(--imig-alema); }
-.imigracao:has(#ep-4:checked) #i-litoral { fill: var(--imig-acoriana); }
-.imigracao:has(#ep-4:checked) #i-sul { fill: var(--imig-italiana); }
-.imigracao:has(#ep-4:checked) #i-serra { fill: var(--imig-tropeiro); }
-.imigracao:has(#ep-4:checked) #i-vale { fill: var(--imig-alema); }
-.imigracao:has(#ep-4:checked) #i-norte { fill: var(--imig-alema); }
-.imigracao:has(#ep-5:checked) #i-litoral { fill: var(--imig-acoriana); }
-.imigracao:has(#ep-5:checked) #i-sul { fill: var(--imig-italiana); }
-.imigracao:has(#ep-5:checked) #i-serra { fill: var(--imig-tropeiro); }
-.imigracao:has(#ep-5:checked) #i-vale { fill: var(--imig-alema); }
-.imigracao:has(#ep-5:checked) #i-norte { fill: var(--imig-alema); }
+/* mapa da ocupacao cada epoca pinta as regioes ja ocupadas */
+.imigracao:has(#ep-1:checked, #ep-2:checked, #ep-3:checked, #ep-4:checked, #ep-5:checked) #i-litoral,
+.imigracao:has(#ep-1:checked, #ep-2:checked, #ep-3:checked) #i-sul { fill: var(--imig-acoriana); }
+.imigracao:has(#ep-2:checked, #ep-3:checked, #ep-4:checked, #ep-5:checked) #i-serra { fill: var(--imig-tropeiro); }
+.imigracao:has(#ep-3:checked, #ep-4:checked, #ep-5:checked) :is(#i-vale, #i-norte) { fill: var(--imig-alema); }
+.imigracao:has(#ep-4:checked, #ep-5:checked) #i-sul { fill: var(--imig-italiana); }
 .imigracao:has(#ep-5:checked) #i-oeste { fill: var(--imig-gaucha); }
-.imigracao:has(#ep-0:checked) .imigracao__pino:is([data-desde="0"]) { opacity: 1; }
+/* pinos fundados ate a epoca */
+.imigracao:has(#ep-0:checked) .imigracao__pino[data-desde="0"] { opacity: 1; }
 .imigracao:has(#ep-1:checked) .imigracao__pino:is([data-desde="0"], [data-desde="1"]) { opacity: 1; }
 .imigracao:has(#ep-2:checked) .imigracao__pino:is([data-desde="0"], [data-desde="1"], [data-desde="2"]) { opacity: 1; }
 .imigracao:has(#ep-3:checked) .imigracao__pino:is([data-desde="0"], [data-desde="1"], [data-desde="2"], [data-desde="3"]) { opacity: 1; }
 .imigracao:has(#ep-4:checked) .imigracao__pino:is([data-desde="0"], [data-desde="1"], [data-desde="2"], [data-desde="3"], [data-desde="4"]) { opacity: 1; }
 .imigracao:has(#ep-5:checked) .imigracao__pino:is([data-desde="0"], [data-desde="1"], [data-desde="2"], [data-desde="3"], [data-desde="4"], [data-desde="5"]) { opacity: 1; }
+/* texto da epoca */
 .imigracao:has(#ep-0:checked) .imigracao__texto[data-epoca="0"] { display: block; }
 .imigracao:has(#ep-1:checked) .imigracao__texto[data-epoca="1"] { display: block; }
 .imigracao:has(#ep-2:checked) .imigracao__texto[data-epoca="2"] { display: block; }
